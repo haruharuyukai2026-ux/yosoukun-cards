@@ -1205,7 +1205,7 @@
    "in1": 0.626
   }
  ],
- "updated": "2026-12-02 23:04",
+ "updated": "2026-12-03 03:49",
  "public_from": "20261021",
  "summary": {
   "本命": {
@@ -15069,20 +15069,6 @@
         "c": 1
        }
       ],
-      "k_nige": 0.585,
-      "k_sasare": 0.167,
-      "k_makurare": 0.104,
-      "k_msasare": 0.106,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.0,
-      "k_makuri": 0.0,
-      "k_msashi": 0.0,
-      "rc_n": 494.0,
-      "rc_win": 0.583,
-      "rc_top2": 0.749,
-      "motor_adj": 0.011,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.77,
       "tilt": 0.0,
       "course": 1,
@@ -15130,20 +15116,6 @@
         "c": 3
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.613,
-      "k_sashi": 0.032,
-      "k_makuri": 0.0,
-      "k_msashi": 0.0,
-      "rc_n": 31.0,
-      "rc_win": 0.032,
-      "rc_top2": 0.097,
-      "motor_adj": -0.027,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.79,
       "tilt": -0.5,
       "course": 2,
@@ -15191,20 +15163,6 @@
         "c": 4
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.028,
-      "k_makuri": 0.088,
-      "k_msashi": 0.06,
-      "rc_n": 292.0,
-      "rc_win": 0.185,
-      "rc_top2": 0.455,
-      "motor_adj": 0.062,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.72,
       "tilt": -0.5,
       "course": 3,
@@ -15252,20 +15210,6 @@
         "c": 6
        }
       ],
-      "k_nige": null,
-      "k_sasare": null,
-      "k_makurare": null,
-      "k_msasare": null,
-      "k_nigashi": null,
-      "k_sashi": null,
-      "k_makuri": null,
-      "k_msashi": null,
-      "rc_n": 0.0,
-      "rc_win": null,
-      "rc_top2": null,
-      "motor_adj": 0.08,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.77,
       "tilt": 0.0,
       "course": 6,
@@ -15313,20 +15257,6 @@
         "c": 3
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.011,
-      "k_makuri": 0.011,
-      "k_msashi": 0.051,
-      "rc_n": 461.0,
-      "rc_win": 0.08,
-      "rc_top2": 0.256,
-      "motor_adj": -0.048,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.85,
       "tilt": -0.5,
       "course": 5,
@@ -15374,20 +15304,6 @@
         "c": 3
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.0,
-      "k_makuri": 0.0,
-      "k_msashi": 0.01,
-      "rc_n": 208.0,
-      "rc_win": 0.019,
-      "rc_top2": 0.101,
-      "motor_adj": -0.027,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.78,
       "tilt": -0.5,
       "course": 4,
@@ -15590,20 +15506,6 @@
         "c": 3
        }
       ],
-      "k_nige": 0.737,
-      "k_sasare": 0.073,
-      "k_makurare": 0.09,
-      "k_msasare": 0.092,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.0,
-      "k_makuri": 0.0,
-      "k_msashi": 0.0,
-      "rc_n": 511.0,
-      "rc_win": 0.736,
-      "rc_top2": 0.861,
-      "motor_adj": -0.017,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.94,
       "tilt": 0.5,
       "course": 1,
@@ -15651,20 +15553,6 @@
         "c": 4
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.545,
-      "k_sashi": 0.024,
-      "k_makuri": 0.049,
-      "k_msashi": 0.0,
-      "rc_n": 124.0,
-      "rc_win": 0.089,
-      "rc_top2": 0.194,
-      "motor_adj": 0.026,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.81,
       "tilt": 0.0,
       "course": 2,
@@ -15712,20 +15600,6 @@
         "c": 4
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.031,
-      "k_makuri": 0.019,
-      "k_msashi": 0.056,
-      "rc_n": 416.0,
-      "rc_win": 0.118,
-      "rc_top2": 0.32,
-      "motor_adj": 0.001,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.95,
       "tilt": -0.5,
       "course": 3,
@@ -15773,20 +15647,6 @@
         "c": 1
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.025,
-      "k_makuri": 0.035,
-      "k_msashi": 0.029,
-      "rc_n": 488.0,
-      "rc_win": 0.109,
-      "rc_top2": 0.338,
-      "motor_adj": -0.006,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.88,
       "tilt": -0.5,
       "course": 4,
@@ -15834,20 +15694,6 @@
         "c": 6
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.0,
-      "k_makuri": 0.008,
-      "k_msashi": 0.024,
-      "rc_n": 128.0,
-      "rc_win": 0.031,
-      "rc_top2": 0.125,
-      "motor_adj": 0.091,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.81,
       "tilt": -0.5,
       "course": 5,
@@ -15895,20 +15741,6 @@
         "c": 2
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.0,
-      "k_makuri": 0.003,
-      "k_msashi": 0.0,
-      "rc_n": 297.0,
-      "rc_win": 0.017,
-      "rc_top2": 0.054,
-      "motor_adj": -0.03,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.93,
       "tilt": -0.5,
       "course": 6,
@@ -16133,20 +15965,6 @@
         "c": 4
        }
       ],
-      "k_nige": 0.752,
-      "k_sasare": 0.056,
-      "k_makurare": 0.1,
-      "k_msasare": 0.07,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.0,
-      "k_makuri": 0.0,
-      "k_msashi": 0.0,
-      "rc_n": 274.0,
-      "rc_win": 0.741,
-      "rc_top2": 0.865,
-      "motor_adj": 0.039,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.81,
       "tilt": -0.5,
       "course": 1,
@@ -16194,20 +16012,6 @@
         "c": 3
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.508,
-      "k_sashi": 0.092,
-      "k_makuri": 0.046,
-      "k_msashi": 0.0,
-      "rc_n": 66.0,
-      "rc_win": 0.136,
-      "rc_top2": 0.348,
-      "motor_adj": 0.014,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.91,
       "tilt": 0.0,
       "course": 2,
@@ -16255,20 +16059,6 @@
         "c": 1
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.005,
-      "k_makuri": 0.032,
-      "k_msashi": 0.005,
-      "rc_n": 382.0,
-      "rc_win": 0.045,
-      "rc_top2": 0.204,
-      "motor_adj": -0.028,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.92,
       "tilt": -0.5,
       "course": 3,
@@ -16316,20 +16106,6 @@
         "c": 3
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.024,
-      "k_makuri": 0.024,
-      "k_msashi": 0.022,
-      "rc_n": 420.0,
-      "rc_win": 0.081,
-      "rc_top2": 0.298,
-      "motor_adj": 0.003,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.91,
       "tilt": -0.5,
       "course": 4,
@@ -16377,20 +16153,6 @@
         "c": 2
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.0,
-      "k_makuri": 0.046,
-      "k_msashi": 0.046,
-      "rc_n": 286.0,
-      "rc_win": 0.098,
-      "rc_top2": 0.168,
-      "motor_adj": 0.038,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.91,
       "tilt": -0.5,
       "course": 6,
@@ -16438,20 +16200,6 @@
         "c": 1
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.011,
-      "k_makuri": 0.011,
-      "k_msashi": 0.017,
-      "rc_n": 179.0,
-      "rc_win": 0.045,
-      "rc_top2": 0.156,
-      "motor_adj": -0.035,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.94,
       "tilt": 0.0,
       "course": 5,
@@ -16686,20 +16434,6 @@
         "c": 6
        }
       ],
-      "k_nige": 0.809,
-      "k_sasare": 0.062,
-      "k_makurare": 0.042,
-      "k_msasare": 0.067,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.0,
-      "k_makuri": 0.0,
-      "k_msashi": 0.0,
-      "rc_n": 569.0,
-      "rc_win": 0.805,
-      "rc_top2": 0.917,
-      "motor_adj": 0.066,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.73,
       "tilt": 0.0,
       "course": 1,
@@ -16747,20 +16481,6 @@
         "c": 4
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.561,
-      "k_sashi": 0.056,
-      "k_makuri": 0.028,
-      "k_msashi": 0.0,
-      "rc_n": 363.0,
-      "rc_win": 0.091,
-      "rc_top2": 0.289,
-      "motor_adj": 0.007,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.75,
       "tilt": 0.0,
       "course": 2,
@@ -16808,20 +16528,6 @@
         "c": 4
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.006,
-      "k_makuri": 0.07,
-      "k_msashi": 0.019,
-      "rc_n": 362.0,
-      "rc_win": 0.102,
-      "rc_top2": 0.232,
-      "motor_adj": -0.031,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.83,
       "tilt": 0.0,
       "course": 3,
@@ -16869,20 +16575,6 @@
         "c": 1
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.006,
-      "k_makuri": 0.038,
-      "k_msashi": 0.024,
-      "rc_n": 341.0,
-      "rc_win": 0.079,
-      "rc_top2": 0.196,
-      "motor_adj": -0.057,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.74,
       "tilt": 0.0,
       "course": 4,
@@ -16930,20 +16622,6 @@
         "c": 6
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.0,
-      "k_makuri": 0.0,
-      "k_msashi": 0.0,
-      "rc_n": 26.0,
-      "rc_win": 0.0,
-      "rc_top2": 0.0,
-      "motor_adj": 0.007,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.81,
       "tilt": 0.0,
       "course": 5,
@@ -16991,20 +16669,6 @@
         "c": 1
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.003,
-      "k_makuri": 0.026,
-      "k_msashi": 0.017,
-      "rc_n": 351.0,
-      "rc_win": 0.046,
-      "rc_top2": 0.123,
-      "motor_adj": 0.054,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.85,
       "tilt": 0.0,
       "course": 6,
@@ -17184,20 +16848,6 @@
         "c": 3
        }
       ],
-      "k_nige": 0.758,
-      "k_sasare": 0.073,
-      "k_makurare": 0.068,
-      "k_msasare": 0.081,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.0,
-      "k_makuri": 0.0,
-      "k_msashi": 0.0,
-      "rc_n": 550.0,
-      "rc_win": 0.753,
-      "rc_top2": 0.869,
-      "motor_adj": -0.028,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.72,
       "tilt": 0.0,
       "course": 1,
@@ -17245,20 +16895,6 @@
         "c": 3
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.614,
-      "k_sashi": 0.023,
-      "k_makuri": 0.0,
-      "k_msashi": 0.0,
-      "rc_n": 44.0,
-      "rc_win": 0.023,
-      "rc_top2": 0.25,
-      "motor_adj": -0.027,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.78,
       "tilt": -0.5,
       "course": 2,
@@ -17306,20 +16942,6 @@
         "c": 5
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.011,
-      "k_makuri": 0.038,
-      "k_msashi": 0.025,
-      "rc_n": 371.0,
-      "rc_win": 0.097,
-      "rc_top2": 0.313,
-      "motor_adj": 0.02,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.8,
       "tilt": -0.5,
       "course": 3,
@@ -17367,20 +16989,6 @@
         "c": 6
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.018,
-      "k_makuri": 0.086,
-      "k_msashi": 0.032,
-      "rc_n": 225.0,
-      "rc_win": 0.142,
-      "rc_top2": 0.338,
-      "motor_adj": 0.053,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.73,
       "tilt": 0.0,
       "course": 4,
@@ -17428,20 +17036,6 @@
         "c": 2
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.003,
-      "k_makuri": 0.041,
-      "k_msashi": 0.026,
-      "rc_n": 345.0,
-      "rc_win": 0.075,
-      "rc_top2": 0.2,
-      "motor_adj": 0.074,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.71,
       "tilt": 0.0,
       "course": 5,
@@ -17489,20 +17083,6 @@
         "c": 4
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.0,
-      "k_makuri": 0.003,
-      "k_msashi": 0.003,
-      "rc_n": 295.0,
-      "rc_win": 0.01,
-      "rc_top2": 0.034,
-      "motor_adj": 0.017,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.78,
       "tilt": -0.5,
       "course": 6,
@@ -17704,20 +17284,6 @@
         "c": 4
        }
       ],
-      "k_nige": 0.294,
-      "k_sasare": 0.265,
-      "k_makurare": 0.123,
-      "k_msasare": 0.225,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.0,
-      "k_makuri": 0.0,
-      "k_msashi": 0.0,
-      "rc_n": 207.0,
-      "rc_win": 0.29,
-      "rc_top2": 0.556,
-      "motor_adj": -0.043,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.72,
       "tilt": 0.0,
       "course": 1,
@@ -17765,20 +17331,6 @@
         "c": 3
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.564,
-      "k_sashi": 0.026,
-      "k_makuri": 0.026,
-      "k_msashi": 0.0,
-      "rc_n": 39.0,
-      "rc_win": 0.051,
-      "rc_top2": 0.231,
-      "motor_adj": -0.017,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.72,
       "tilt": 0.0,
       "course": 2,
@@ -17826,20 +17378,6 @@
         "c": 3
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.011,
-      "k_makuri": 0.065,
-      "k_msashi": 0.025,
-      "rc_n": 453.0,
-      "rc_win": 0.11,
-      "rc_top2": 0.375,
-      "motor_adj": -0.014,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.74,
       "tilt": 0.0,
       "course": 3,
@@ -17887,20 +17425,6 @@
         "c": 3
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.022,
-      "k_makuri": 0.104,
-      "k_msashi": 0.062,
-      "rc_n": 364.0,
-      "rc_win": 0.212,
-      "rc_top2": 0.459,
-      "motor_adj": 0.064,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.68,
       "tilt": 0.0,
       "course": 4,
@@ -17948,20 +17472,6 @@
         "c": 6
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.0,
-      "k_makuri": 0.0,
-      "k_msashi": 0.0,
-      "rc_n": 10.0,
-      "rc_win": 0.0,
-      "rc_top2": 0.0,
-      "motor_adj": -0.057,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.71,
       "tilt": 0.0,
       "course": 5,
@@ -18009,20 +17519,6 @@
         "c": 1
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.0,
-      "k_makuri": 0.0,
-      "k_msashi": 0.0,
-      "rc_n": 333.0,
-      "rc_win": 0.003,
-      "rc_top2": 0.015,
-      "motor_adj": 0.058,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.64,
       "tilt": 0.0,
       "course": 6,
@@ -18306,20 +17802,6 @@
         "c": 2
        }
       ],
-      "k_nige": 0.682,
-      "k_sasare": 0.086,
-      "k_makurare": 0.097,
-      "k_msasare": 0.104,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.0,
-      "k_makuri": 0.0,
-      "k_msashi": 0.0,
-      "rc_n": 728.0,
-      "rc_win": 0.677,
-      "rc_top2": 0.823,
-      "motor_adj": -0.056,
-      "setsu_n": 9.0,
-      "setsu_fin": 4.0,
       "ex": 6.79,
       "tilt": -0.5,
       "course": 1,
@@ -18365,20 +17847,6 @@
         "c": 5
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.57,
-      "k_sashi": 0.083,
-      "k_makuri": 0.04,
-      "k_msashi": 0.0,
-      "rc_n": 410.0,
-      "rc_win": 0.139,
-      "rc_top2": 0.383,
-      "motor_adj": -0.001,
-      "setsu_n": 7.0,
-      "setsu_fin": 4.286,
       "ex": 6.81,
       "tilt": -0.5,
       "course": 2,
@@ -18424,20 +17892,6 @@
         "c": 1
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.028,
-      "k_makuri": 0.124,
-      "k_msashi": 0.055,
-      "rc_n": 147.0,
-      "rc_win": 0.218,
-      "rc_top2": 0.401,
-      "motor_adj": -0.041,
-      "setsu_n": 9.0,
-      "setsu_fin": 3.556,
       "ex": 6.8,
       "tilt": 0.0,
       "course": 3,
@@ -18483,20 +17937,6 @@
         "c": 2
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.015,
-      "k_makuri": 0.044,
-      "k_msashi": 0.029,
-      "rc_n": 141.0,
-      "rc_win": 0.099,
-      "rc_top2": 0.22,
-      "motor_adj": 0.005,
-      "setsu_n": 8.0,
-      "setsu_fin": 4.0,
       "ex": 6.73,
       "tilt": -0.5,
       "course": 4,
@@ -18542,20 +17982,6 @@
         "c": 6
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.007,
-      "k_makuri": 0.009,
-      "k_msashi": 0.028,
-      "rc_n": 428.0,
-      "rc_win": 0.051,
-      "rc_top2": 0.203,
-      "motor_adj": -0.018,
-      "setsu_n": 9.0,
-      "setsu_fin": 4.111,
       "ex": 6.73,
       "tilt": -0.5,
       "course": 5,
@@ -18601,20 +18027,6 @@
         "c": 3
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.0,
-      "k_makuri": 0.003,
-      "k_msashi": 0.011,
-      "rc_n": 370.0,
-      "rc_win": 0.019,
-      "rc_top2": 0.078,
-      "motor_adj": -0.036,
-      "setsu_n": 7.0,
-      "setsu_fin": 4.0,
       "ex": 6.77,
       "tilt": 0.0,
       "course": 6,
@@ -18896,20 +18308,6 @@
         "c": 2
        }
       ],
-      "k_nige": 0.745,
-      "k_sasare": 0.042,
-      "k_makurare": 0.127,
-      "k_msasare": 0.059,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.0,
-      "k_makuri": 0.0,
-      "k_msashi": 0.0,
-      "rc_n": 581.0,
-      "rc_win": 0.738,
-      "rc_top2": 0.831,
-      "motor_adj": 0.021,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 7.0,
       "tilt": 0.0,
       "course": 1,
@@ -18955,20 +18353,6 @@
         "c": 1
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.532,
-      "k_sashi": 0.058,
-      "k_makuri": 0.043,
-      "k_msashi": 0.0,
-      "rc_n": 139.0,
-      "rc_win": 0.101,
-      "rc_top2": 0.309,
-      "motor_adj": -0.017,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.84,
       "tilt": -0.5,
       "course": 2,
@@ -19014,20 +18398,6 @@
         "c": 4
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.01,
-      "k_makuri": 0.017,
-      "k_msashi": 0.035,
-      "rc_n": 404.0,
-      "rc_win": 0.072,
-      "rc_top2": 0.295,
-      "motor_adj": -0.022,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.85,
       "tilt": -0.5,
       "course": 3,
@@ -19073,20 +18443,6 @@
         "c": 3
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.02,
-      "k_makuri": 0.008,
-      "k_msashi": 0.008,
-      "rc_n": 254.0,
-      "rc_win": 0.035,
-      "rc_top2": 0.154,
-      "motor_adj": 0.055,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.77,
       "tilt": -0.5,
       "course": 4,
@@ -19132,20 +18488,6 @@
         "c": 1
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.003,
-      "k_makuri": 0.028,
-      "k_msashi": 0.033,
-      "rc_n": 402.0,
-      "rc_win": 0.08,
-      "rc_top2": 0.197,
-      "motor_adj": -0.026,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.9,
       "tilt": -0.5,
       "course": 5,
@@ -19191,20 +18533,6 @@
         "c": 3
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.008,
-      "k_makuri": 0.012,
-      "k_msashi": 0.012,
-      "rc_n": 248.0,
-      "rc_win": 0.032,
-      "rc_top2": 0.105,
-      "motor_adj": 0.028,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.8,
       "tilt": -0.5,
       "course": 6,
@@ -19442,20 +18770,6 @@
         "c": 1
        }
       ],
-      "k_nige": 0.694,
-      "k_sasare": 0.108,
-      "k_makurare": 0.09,
-      "k_msasare": 0.077,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.0,
-      "k_makuri": 0.0,
-      "k_msashi": 0.0,
-      "rc_n": 562.0,
-      "rc_win": 0.685,
-      "rc_top2": 0.842,
-      "motor_adj": 0.023,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.66,
       "tilt": 0.0,
       "course": 1,
@@ -19503,20 +18817,6 @@
         "c": 4
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.545,
-      "k_sashi": 0.011,
-      "k_makuri": 0.068,
-      "k_msashi": 0.0,
-      "rc_n": 89.0,
-      "rc_win": 0.09,
-      "rc_top2": 0.281,
-      "motor_adj": 0.059,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.63,
       "tilt": 0.0,
       "course": 2,
@@ -19564,20 +18864,6 @@
         "c": 3
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.017,
-      "k_makuri": 0.058,
-      "k_msashi": 0.069,
-      "rc_n": 483.0,
-      "rc_win": 0.17,
-      "rc_top2": 0.416,
-      "motor_adj": 0.018,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.76,
       "tilt": 0.0,
       "course": 3,
@@ -19625,20 +18911,6 @@
         "c": 3
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.019,
-      "k_makuri": 0.036,
-      "k_msashi": 0.038,
-      "rc_n": 371.0,
-      "rc_win": 0.097,
-      "rc_top2": 0.291,
-      "motor_adj": 0.001,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.63,
       "tilt": 0.0,
       "course": 4,
@@ -19686,20 +18958,6 @@
         "c": 1
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.015,
-      "k_makuri": 0.011,
-      "k_msashi": 0.07,
-      "rc_n": 463.0,
-      "rc_win": 0.108,
-      "rc_top2": 0.285,
-      "motor_adj": 0.006,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.74,
       "tilt": -0.5,
       "course": 5,
@@ -19747,20 +19005,6 @@
         "c": 3
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.0,
-      "k_makuri": 0.016,
-      "k_msashi": 0.016,
-      "rc_n": 326.0,
-      "rc_win": 0.037,
-      "rc_top2": 0.098,
-      "motor_adj": -0.015,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.68,
       "tilt": 0.0,
       "course": 6,
@@ -19942,20 +19186,6 @@
         "c": 1
        }
       ],
-      "k_nige": 0.694,
-      "k_sasare": 0.092,
-      "k_makurare": 0.098,
-      "k_msasare": 0.092,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.0,
-      "k_makuri": 0.0,
-      "k_msashi": 0.0,
-      "rc_n": 484.0,
-      "rc_win": 0.688,
-      "rc_top2": 0.829,
-      "motor_adj": 0.02,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.67,
       "tilt": 0.0,
       "course": 1,
@@ -20003,20 +19233,6 @@
         "c": 1
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.611,
-      "k_sashi": 0.154,
-      "k_makuri": 0.016,
-      "k_msashi": 0.0,
-      "rc_n": 450.0,
-      "rc_win": 0.196,
-      "rc_top2": 0.549,
-      "motor_adj": -0.044,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.76,
       "tilt": -0.5,
       "course": 2,
@@ -20064,20 +19280,6 @@
         "c": 4
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.022,
-      "k_makuri": 0.061,
-      "k_msashi": 0.11,
-      "rc_n": 187.0,
-      "rc_win": 0.198,
-      "rc_top2": 0.455,
-      "motor_adj": 0.064,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.65,
       "tilt": 0.0,
       "course": 3,
@@ -20125,20 +19327,6 @@
         "c": 2
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.016,
-      "k_makuri": 0.099,
-      "k_msashi": 0.023,
-      "rc_n": 387.0,
-      "rc_win": 0.163,
-      "rc_top2": 0.331,
-      "motor_adj": -0.033,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.66,
       "tilt": 0.0,
       "course": 4,
@@ -20186,20 +19374,6 @@
         "c": 3
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.0,
-      "k_makuri": 0.007,
-      "k_msashi": 0.052,
-      "rc_n": 408.0,
-      "rc_win": 0.074,
-      "rc_top2": 0.225,
-      "motor_adj": 0.063,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.71,
       "tilt": 0.0,
       "course": 5,
@@ -20247,20 +19421,6 @@
         "c": 4
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.0,
-      "k_makuri": 0.0,
-      "k_msashi": 0.006,
-      "rc_n": 354.0,
-      "rc_win": 0.008,
-      "rc_top2": 0.059,
-      "motor_adj": 0.076,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.7,
       "tilt": -0.5,
       "course": 6,
@@ -20508,20 +19668,6 @@
         "c": 5
        }
       ],
-      "k_nige": 0.814,
-      "k_sasare": 0.048,
-      "k_makurare": 0.057,
-      "k_msasare": 0.069,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.0,
-      "k_makuri": 0.0,
-      "k_msashi": 0.0,
-      "rc_n": 653.0,
-      "rc_win": 0.813,
-      "rc_top2": 0.902,
-      "motor_adj": 0.038,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.67,
       "tilt": 0.0,
       "course": 1,
@@ -20569,20 +19715,6 @@
         "c": 5
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.561,
-      "k_sashi": 0.086,
-      "k_makuri": 0.034,
-      "k_msashi": 0.0,
-      "rc_n": 397.0,
-      "rc_win": 0.146,
-      "rc_top2": 0.441,
-      "motor_adj": 0.026,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.68,
       "tilt": -0.5,
       "course": 2,
@@ -20630,20 +19762,6 @@
         "c": 1
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.021,
-      "k_makuri": 0.069,
-      "k_msashi": 0.01,
-      "rc_n": 395.0,
-      "rc_win": 0.111,
-      "rc_top2": 0.359,
-      "motor_adj": -0.044,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.73,
       "tilt": 0.0,
       "course": 3,
@@ -20691,20 +19809,6 @@
         "c": 6
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.025,
-      "k_makuri": 0.025,
-      "k_msashi": 0.025,
-      "rc_n": 360.0,
-      "rc_win": 0.092,
-      "rc_top2": 0.231,
-      "motor_adj": 0.031,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.69,
       "tilt": 0.0,
       "course": 4,
@@ -20752,20 +19856,6 @@
         "c": 6
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.003,
-      "k_makuri": 0.003,
-      "k_msashi": 0.017,
-      "rc_n": 301.0,
-      "rc_win": 0.027,
-      "rc_top2": 0.076,
-      "motor_adj": 0.034,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.73,
       "tilt": -0.5,
       "course": 5,
@@ -20813,20 +19903,6 @@
         "c": 3
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.0,
-      "k_makuri": 0.0,
-      "k_msashi": 0.0,
-      "rc_n": 128.0,
-      "rc_win": 0.0,
-      "rc_top2": 0.023,
-      "motor_adj": -0.035,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.78,
       "tilt": -0.5,
       "course": 6,
@@ -21065,20 +20141,6 @@
         "c": 1
        }
       ],
-      "k_nige": 0.758,
-      "k_sasare": 0.051,
-      "k_makurare": 0.097,
-      "k_msasare": 0.077,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.0,
-      "k_makuri": 0.0,
-      "k_msashi": 0.0,
-      "rc_n": 423.0,
-      "rc_win": 0.742,
-      "rc_top2": 0.863,
-      "motor_adj": 0.017,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.66,
       "tilt": 0.0,
       "course": 1,
@@ -21126,20 +20188,6 @@
         "c": 2
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.546,
-      "k_sashi": 0.084,
-      "k_makuri": 0.053,
-      "k_msashi": 0.0,
-      "rc_n": 265.0,
-      "rc_win": 0.155,
-      "rc_top2": 0.472,
-      "motor_adj": 0.057,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.64,
       "tilt": 0.0,
       "course": 2,
@@ -21187,20 +20235,6 @@
         "c": 3
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.008,
-      "k_makuri": 0.105,
-      "k_msashi": 0.021,
-      "rc_n": 240.0,
-      "rc_win": 0.154,
-      "rc_top2": 0.317,
-      "motor_adj": 0.044,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.56,
       "tilt": -0.5,
       "course": 3,
@@ -21248,20 +20282,6 @@
         "c": 6
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.018,
-      "k_makuri": 0.029,
-      "k_msashi": 0.029,
-      "rc_n": 174.0,
-      "rc_win": 0.08,
-      "rc_top2": 0.201,
-      "motor_adj": -0.009,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.78,
       "tilt": 0.0,
       "course": 4,
@@ -21309,20 +20329,6 @@
         "c": 6
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.004,
-      "k_makuri": 0.006,
-      "k_msashi": 0.012,
-      "rc_n": 491.0,
-      "rc_win": 0.026,
-      "rc_top2": 0.128,
-      "motor_adj": 0.004,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.63,
       "tilt": 0.0,
       "course": 5,
@@ -21370,20 +20376,6 @@
         "c": 6
        }
       ],
-      "k_nige": 0.0,
-      "k_sasare": 0.0,
-      "k_makurare": 0.0,
-      "k_msasare": 0.0,
-      "k_nigashi": 0.0,
-      "k_sashi": 0.0,
-      "k_makuri": 0.005,
-      "k_msashi": 0.009,
-      "rc_n": 443.0,
-      "rc_win": 0.018,
-      "rc_top2": 0.09,
-      "motor_adj": -0.04,
-      "setsu_n": 0.0,
-      "setsu_fin": null,
       "ex": 6.72,
       "tilt": 0.0,
       "course": 6,
@@ -30831,11 +29823,7 @@
       "course": 1,
       "exst": 0.09,
       "ai": 84,
-      "pop": 84,
-      "oe_c": 7.0,
-      "gc": "A",
-      "oe_m": 6.2,
-      "gm": "A"
+      "pop": 84
      },
      {
       "w": 2,
@@ -30876,11 +29864,7 @@
       "course": 2,
       "exst": -0.03,
       "ai": 4,
-      "pop": 4,
-      "oe_c": 7.37,
-      "gc": "C",
-      "oe_m": 6.17,
-      "gm": "A"
+      "pop": 4
      },
      {
       "w": 3,
@@ -30921,11 +29905,7 @@
       "course": 3,
       "exst": -0.11,
       "ai": 7,
-      "pop": 3,
-      "oe_c": 7.28,
-      "gc": "C",
-      "oe_m": 6.3,
-      "gm": "B"
+      "pop": 3
      },
      {
       "w": 4,
@@ -30966,11 +29946,7 @@
       "course": 4,
       "exst": 0.01,
       "ai": 2,
-      "pop": 3,
-      "oe_c": 7.2,
-      "gc": "A",
-      "oe_m": 6.43,
-      "gm": "C"
+      "pop": 3
      },
      {
       "w": 5,
@@ -31011,11 +29987,7 @@
       "course": 5,
       "exst": -0.01,
       "ai": 2,
-      "pop": 4,
-      "oe_c": 7.2,
-      "gc": "A",
-      "oe_m": 6.5,
-      "gm": "C"
+      "pop": 4
      },
      {
       "w": 6,
@@ -31056,11 +30028,7 @@
       "course": 6,
       "exst": -0.01,
       "ai": 1,
-      "pop": 2,
-      "oe_c": 7.27,
-      "gc": "B",
-      "oe_m": 6.23,
-      "gm": "B"
+      "pop": 2
      }
     ],
     "wind": 1.0,
@@ -31294,11 +30262,7 @@
       "course": 1,
       "exst": -0.21,
       "ai": 72,
-      "pop": 67,
-      "oe_c": 7.2,
-      "gc": "B",
-      "oe_m": 5.97,
-      "gm": "A"
+      "pop": 67
      },
      {
       "w": 2,
@@ -31339,11 +30303,7 @@
       "course": 2,
       "exst": -0.08,
       "ai": 5,
-      "pop": 6,
-      "oe_c": 7.13,
-      "gc": "A",
-      "oe_m": 6.43,
-      "gm": "B"
+      "pop": 6
      },
      {
       "w": 3,
@@ -31384,11 +30344,7 @@
       "course": 3,
       "exst": -0.06,
       "ai": 9,
-      "pop": 6,
-      "oe_c": 7.23,
-      "gc": "B",
-      "oe_m": 6.47,
-      "gm": "C"
+      "pop": 6
      },
      {
       "w": 4,
@@ -31429,11 +30385,7 @@
       "course": 4,
       "exst": 0.07,
       "ai": 13,
-      "pop": 17,
-      "oe_c": 7.25,
-      "gc": "C",
-      "oe_m": 6.03,
-      "gm": "A"
+      "pop": 17
      },
      {
       "w": 5,
@@ -31474,11 +30426,7 @@
       "course": 5,
       "exst": 0.1,
       "ai": 1,
-      "pop": 2,
-      "oe_c": 7.17,
-      "gc": "A",
-      "oe_m": 6.55,
-      "gm": "C"
+      "pop": 2
      },
      {
       "w": 6,
@@ -31519,11 +30467,7 @@
       "course": 6,
       "exst": 0.08,
       "ai": 1,
-      "pop": 2,
-      "oe_c": 7.33,
-      "gc": "C",
-      "oe_m": 6.43,
-      "gm": "B"
+      "pop": 2
      }
     ],
     "wind": 1.0,
@@ -31765,11 +30709,7 @@
       "course": 1,
       "exst": -0.09,
       "ai": 78,
-      "pop": 71,
-      "oe_c": 7.77,
-      "gc": "A",
-      "oe_m": 5.13,
-      "gm": "A"
+      "pop": 71
      },
      {
       "w": 2,
@@ -31810,11 +30750,7 @@
       "course": 2,
       "exst": -0.04,
       "ai": 7,
-      "pop": 14,
-      "oe_c": 7.86,
-      "gc": "C",
-      "oe_m": 5.5,
-      "gm": "B"
+      "pop": 14
      },
      {
       "w": 3,
@@ -31855,11 +30791,7 @@
       "course": 3,
       "exst": -0.02,
       "ai": 10,
-      "pop": 7,
-      "oe_c": 7.72,
-      "gc": "A",
-      "oe_m": 5.43,
-      "gm": "A"
+      "pop": 7
      },
      {
       "w": 4,
@@ -31900,11 +30832,7 @@
       "course": 4,
       "exst": -0.01,
       "ai": 3,
-      "pop": 5,
-      "oe_c": 7.84,
-      "gc": "C",
-      "oe_m": 5.72,
-      "gm": "C"
+      "pop": 5
      },
      {
       "w": 5,
@@ -31945,11 +30873,7 @@
       "course": 5,
       "exst": -0.04,
       "ai": 2,
-      "pop": 1,
-      "oe_c": 7.8,
-      "gc": "B",
-      "oe_m": 5.6,
-      "gm": "C"
+      "pop": 1
      },
      {
       "w": 6,
@@ -31990,11 +30914,7 @@
       "course": 6,
       "exst": 0.17,
       "ai": 1,
-      "pop": 1,
-      "oe_c": 7.81,
-      "gc": "B",
-      "oe_m": 5.47,
-      "gm": "B"
+      "pop": 1
      }
     ],
     "wind": 4.0,
@@ -32190,11 +31110,7 @@
       "course": 1,
       "exst": -0.02,
       "ai": 48,
-      "pop": 40,
-      "oe_c": 7.8,
-      "gc": "B",
-      "oe_m": 5.37,
-      "gm": "A"
+      "pop": 40
      },
      {
       "w": 2,
@@ -32235,11 +31151,7 @@
       "course": 2,
       "exst": 0.06,
       "ai": 3,
-      "pop": 6,
-      "oe_c": 7.63,
-      "gc": "A",
-      "oe_m": 5.83,
-      "gm": "C"
+      "pop": 6
      },
      {
       "w": 3,
@@ -32280,11 +31192,7 @@
       "course": 3,
       "exst": -0.08,
       "ai": 34,
-      "pop": 27,
-      "oe_c": 7.83,
-      "gc": "C",
-      "oe_m": 5.53,
-      "gm": "B"
+      "pop": 27
      },
      {
       "w": 4,
@@ -32325,11 +31233,7 @@
       "course": 4,
       "exst": -0.01,
       "ai": 3,
-      "pop": 5,
-      "oe_c": 7.8,
-      "gc": "B",
-      "oe_m": 5.97,
-      "gm": "C"
+      "pop": 5
      },
      {
       "w": 5,
@@ -32370,11 +31274,7 @@
       "course": 5,
       "exst": 0.03,
       "ai": 10,
-      "pop": 17,
-      "oe_c": 7.7,
-      "gc": "A",
-      "oe_m": 5.33,
-      "gm": "A"
+      "pop": 17
      },
      {
       "w": 6,
@@ -32415,11 +31315,7 @@
       "course": 6,
       "exst": 0.04,
       "ai": 1,
-      "pop": 4,
-      "oe_c": 7.87,
-      "gc": "C",
-      "oe_m": 5.4,
-      "gm": "B"
+      "pop": 4
      }
     ],
     "wind": 4.0,
@@ -32692,11 +31588,7 @@
       "course": 1,
       "exst": 0.01,
       "ai": 76,
-      "pop": 66,
-      "oe_c": 5.99,
-      "gc": "B",
-      "oe_m": 5.41,
-      "gm": "A"
+      "pop": 66
      },
      {
       "w": 2,
@@ -32737,11 +31629,7 @@
       "course": 2,
       "exst": -0.07,
       "ai": 9,
-      "pop": 13,
-      "oe_c": 5.94,
-      "gc": "A",
-      "oe_m": 5.74,
-      "gm": "C"
+      "pop": 13
      },
      {
       "w": 3,
@@ -32782,11 +31670,7 @@
       "course": 3,
       "exst": 0.16,
       "ai": 7,
-      "pop": 12,
-      "oe_c": 6.02,
-      "gc": "C",
-      "oe_m": 5.63,
-      "gm": "B"
+      "pop": 12
      },
      {
       "w": 4,
@@ -32828,10 +31712,6 @@
       "exst": 0.09,
       "ai": 3,
       "pop": 4,
-      "oe_c": 6.0,
-      "gc": "B",
-      "oe_m": 5.65,
-      "gm": "B",
       "mrank": 7,
       "mcount": 44
      },
@@ -32874,11 +31754,7 @@
       "course": 5,
       "exst": 0.1,
       "ai": 5,
-      "pop": 5,
-      "oe_c": 5.96,
-      "gc": "A",
-      "oe_m": 5.83,
-      "gm": "C"
+      "pop": 5
      },
      {
       "w": 6,
@@ -32920,10 +31796,6 @@
       "exst": 0.16,
       "ai": 0,
       "pop": 2,
-      "oe_c": 6.0,
-      "gc": "B",
-      "oe_m": 5.62,
-      "gm": "A",
       "mrank": 7,
       "mcount": 44
      }
@@ -33159,11 +32031,7 @@
       "course": 1,
       "exst": -0.11,
       "ai": 82,
-      "pop": 75,
-      "oe_c": 5.91,
-      "gc": "A",
-      "oe_m": 5.55,
-      "gm": "A"
+      "pop": 75
      },
      {
       "w": 2,
@@ -33205,10 +32073,6 @@
       "exst": 0.01,
       "ai": 3,
       "pop": 6,
-      "oe_c": 5.91,
-      "gc": "A",
-      "oe_m": 6.09,
-      "gm": "C",
       "mrank": 17,
       "mcount": 44
      },
@@ -33252,10 +32116,6 @@
       "exst": -0.12,
       "ai": 10,
       "pop": 8,
-      "oe_c": 5.93,
-      "gc": "B",
-      "oe_m": 5.82,
-      "gm": "B",
       "mrank": 7,
       "mcount": 44
      },
@@ -33299,10 +32159,6 @@
       "exst": -0.13,
       "ai": 3,
       "pop": 5,
-      "oe_c": 5.99,
-      "gc": "C",
-      "oe_m": 5.74,
-      "gm": "A",
       "mrank": 17,
       "mcount": 44
      },
@@ -33346,10 +32202,6 @@
       "exst": -0.15,
       "ai": 0,
       "pop": 2,
-      "oe_c": 5.99,
-      "gc": "C",
-      "oe_m": 5.84,
-      "gm": "C",
       "mrank": 17,
       "mcount": 44
      },
@@ -33393,10 +32245,6 @@
       "exst": 0.07,
       "ai": 2,
       "pop": 3,
-      "oe_c": 5.97,
-      "gc": "B",
-      "oe_m": 5.8,
-      "gm": "B",
       "mrank": 17,
       "mcount": 44
      }
@@ -33637,11 +32485,7 @@
       "course": 1,
       "exst": -0.02,
       "ai": 76,
-      "pop": 71,
-      "oe_c": 5.97,
-      "gc": "A",
-      "oe_m": 5.64,
-      "gm": "C"
+      "pop": 71
      },
      {
       "w": 2,
@@ -33682,11 +32526,7 @@
       "course": 2,
       "exst": 0.11,
       "ai": 7,
-      "pop": 7,
-      "oe_c": 5.99,
-      "gc": "B",
-      "oe_m": 5.55,
-      "gm": "A"
+      "pop": 7
      },
      {
       "w": 3,
@@ -33728,10 +32568,6 @@
       "exst": 0.12,
       "ai": 2,
       "pop": 4,
-      "oe_c": 6.06,
-      "gc": "C",
-      "oe_m": 5.73,
-      "gm": "C",
       "mrank": 7,
       "mcount": 44
      },
@@ -33774,11 +32610,7 @@
       "course": 4,
       "exst": 0.11,
       "ai": 11,
-      "pop": 11,
-      "oe_c": 6.03,
-      "gc": "C",
-      "oe_m": 5.49,
-      "gm": "A"
+      "pop": 11
      },
      {
       "w": 5,
@@ -33820,10 +32652,6 @@
       "exst": -0.07,
       "ai": 2,
       "pop": 4,
-      "oe_c": 6.0,
-      "gc": "B",
-      "oe_m": 5.57,
-      "gm": "B",
       "mrank": 7,
       "mcount": 44
      },
@@ -33866,11 +32694,7 @@
       "course": 6,
       "exst": -0.03,
       "ai": 0,
-      "pop": 3,
-      "oe_c": 5.96,
-      "gc": "A",
-      "oe_m": 5.55,
-      "gm": "A"
+      "pop": 3
      }
     ],
     "wind": 1.0,
@@ -34124,10 +32948,6 @@
       "exst": 0.15,
       "ai": 75,
       "pop": 70,
-      "oe_c": 7.22,
-      "gc": "A",
-      "oe_m": 5.19,
-      "gm": "A",
       "mrank": 3,
       "mcount": 46
      },
@@ -34171,10 +32991,6 @@
       "exst": 0.21,
       "ai": 2,
       "pop": 4,
-      "oe_c": 7.28,
-      "gc": "C",
-      "oe_m": 5.48,
-      "gm": "B",
       "mrank": 44,
       "mcount": 46
      },
@@ -34218,10 +33034,6 @@
       "exst": 0.15,
       "ai": 19,
       "pop": 16,
-      "oe_c": 7.23,
-      "gc": "A",
-      "oe_m": 5.48,
-      "gm": "B",
       "mrank": 45,
       "mcount": 46
      },
@@ -34265,10 +33077,6 @@
       "exst": 0.26,
       "ai": 2,
       "pop": 4,
-      "oe_c": 7.32,
-      "gc": "C",
-      "oe_m": 5.44,
-      "gm": "B",
       "mrank": 33,
       "mcount": 46
      },
@@ -34312,10 +33120,6 @@
       "exst": 0.39,
       "ai": 2,
       "pop": 3,
-      "oe_c": 7.24,
-      "gc": "B",
-      "oe_m": 5.4,
-      "gm": "A",
       "mrank": 6,
       "mcount": 46
      },
@@ -34359,10 +33163,6 @@
       "exst": 0.14,
       "ai": 1,
       "pop": 2,
-      "oe_c": 7.27,
-      "gc": "B",
-      "oe_m": 5.7,
-      "gm": "C",
       "mrank": 29,
       "mcount": 46
      }
@@ -34617,11 +33417,7 @@
       "course": 1,
       "exst": 0.03,
       "ai": 89,
-      "pop": 74,
-      "oe_c": 6.96,
-      "gc": "A",
-      "oe_m": 5.87,
-      "gm": "A"
+      "pop": 74
      },
      {
       "w": 2,
@@ -34663,10 +33459,6 @@
       "exst": 0.11,
       "ai": 3,
       "pop": 6,
-      "oe_c": 7.03,
-      "gc": "A",
-      "oe_m": 6.0,
-      "gm": "C",
       "mrank": 29,
       "mcount": 44
      },
@@ -34710,10 +33502,6 @@
       "exst": 0.15,
       "ai": 2,
       "pop": 5,
-      "oe_c": 7.13,
-      "gc": "B",
-      "oe_m": 5.88,
-      "gm": "B",
       "mrank": 27,
       "mcount": 44
      },
@@ -34756,11 +33544,7 @@
       "course": 4,
       "exst": 0.02,
       "ai": 5,
-      "pop": 7,
-      "oe_c": 7.13,
-      "gc": "B",
-      "oe_m": 5.95,
-      "gm": "B"
+      "pop": 7
      },
      {
       "w": 5,
@@ -34802,10 +33586,6 @@
       "exst": 0.16,
       "ai": 1,
       "pop": 4,
-      "oe_c": 7.2,
-      "gc": "C",
-      "oe_m": 5.68,
-      "gm": "A",
       "mrank": 26,
       "mcount": 44
      },
@@ -34848,11 +33628,7 @@
       "course": 6,
       "exst": 0.11,
       "ai": 1,
-      "pop": 4,
-      "oe_c": 7.11,
-      "gc": "B",
-      "oe_m": 5.98,
-      "gm": "C"
+      "pop": 4
      }
     ],
     "wind": 1.0,
@@ -35085,11 +33861,7 @@
       "course": 1,
       "exst": 0.23,
       "ai": 84,
-      "pop": 66,
-      "oe_c": 7.06,
-      "gc": "A",
-      "oe_m": 5.73,
-      "gm": "C"
+      "pop": 66
      },
      {
       "w": 2,
@@ -35131,10 +33903,6 @@
       "exst": 0.25,
       "ai": 5,
       "pop": 8,
-      "oe_c": 7.03,
-      "gc": "A",
-      "oe_m": 5.38,
-      "gm": "A",
       "mrank": 36,
       "mcount": 44
      },
@@ -35177,11 +33945,7 @@
       "course": 3,
       "exst": 0.19,
       "ai": 3,
-      "pop": 4,
-      "oe_c": 7.11,
-      "gc": "B",
-      "oe_m": 5.49,
-      "gm": "B"
+      "pop": 4
      },
      {
       "w": 4,
@@ -35223,10 +33987,6 @@
       "exst": 0.16,
       "ai": 3,
       "pop": 4,
-      "oe_c": 7.24,
-      "gc": "C",
-      "oe_m": 5.5,
-      "gm": "B",
       "mrank": 27,
       "mcount": 44
      },
@@ -35270,10 +34030,6 @@
       "exst": 0.19,
       "ai": 1,
       "pop": 4,
-      "oe_c": 7.11,
-      "gc": "B",
-      "oe_m": 5.61,
-      "gm": "C",
       "mrank": 12,
       "mcount": 44
      },
@@ -35317,10 +34073,6 @@
       "exst": 0.09,
       "ai": 4,
       "pop": 13,
-      "oe_c": 7.2,
-      "gc": "C",
-      "oe_m": 5.37,
-      "gm": "A",
       "mrank": 32,
       "mcount": 44
      }
@@ -35554,11 +34306,7 @@
       "course": 1,
       "exst": 0.14,
       "ai": 72,
-      "pop": 67,
-      "oe_c": 5.93,
-      "gc": "A",
-      "oe_m": 5.4,
-      "gm": "B"
+      "pop": 67
      },
      {
       "w": 2,
@@ -35599,11 +34347,7 @@
       "course": 2,
       "exst": 0.04,
       "ai": 6,
-      "pop": 9,
-      "oe_c": 6.1,
-      "gc": "C",
-      "oe_m": 5.3,
-      "gm": "A"
+      "pop": 9
      },
      {
       "w": 3,
@@ -35644,11 +34388,7 @@
       "course": 3,
       "exst": 0.04,
       "ai": 6,
-      "pop": 8,
-      "oe_c": 6.1,
-      "gc": "C",
-      "oe_m": 5.2,
-      "gm": "A"
+      "pop": 8
      },
      {
       "w": 4,
@@ -35689,11 +34429,7 @@
       "course": 4,
       "exst": -0.01,
       "ai": 10,
-      "pop": 11,
-      "oe_c": 6.0,
-      "gc": "A",
-      "oe_m": 5.3,
-      "gm": "A"
+      "pop": 11
      },
      {
       "w": 5,
@@ -35734,11 +34470,7 @@
       "course": 5,
       "exst": -0.02,
       "ai": 4,
-      "pop": 4,
-      "oe_c": 6.0,
-      "gc": "A",
-      "oe_m": 5.57,
-      "gm": "C"
+      "pop": 4
      },
      {
       "w": 6,
@@ -35779,11 +34511,7 @@
       "course": 6,
       "exst": -0.06,
       "ai": 1,
-      "pop": 1,
-      "oe_c": 6.03,
-      "gc": "B",
-      "oe_m": 5.53,
-      "gm": "C"
+      "pop": 1
      }
     ],
     "wind": 3.0,
@@ -36025,11 +34753,7 @@
       "course": 1,
       "exst": -0.07,
       "ai": 78,
-      "pop": 65,
-      "oe_c": 5.97,
-      "gc": "A",
-      "oe_m": 5.37,
-      "gm": "A"
+      "pop": 65
      },
      {
       "w": 2,
@@ -36070,11 +34794,7 @@
       "course": 2,
       "exst": 0.01,
       "ai": 7,
-      "pop": 14,
-      "oe_c": 5.97,
-      "gc": "A",
-      "oe_m": 5.6,
-      "gm": "C"
+      "pop": 14
      },
      {
       "w": 3,
@@ -36115,11 +34835,7 @@
       "course": 3,
       "exst": 0.02,
       "ai": 3,
-      "pop": 4,
-      "oe_c": 6.0,
-      "gc": "B",
-      "oe_m": 5.73,
-      "gm": "C"
+      "pop": 4
      },
      {
       "w": 4,
@@ -36160,11 +34876,7 @@
       "course": 4,
       "exst": 0.05,
       "ai": 9,
-      "pop": 13,
-      "oe_c": 6.17,
-      "gc": "C",
-      "oe_m": 5.57,
-      "gm": "B"
+      "pop": 13
      },
      {
       "w": 5,
@@ -36205,11 +34917,7 @@
       "course": 5,
       "exst": 0.13,
       "ai": 1,
-      "pop": 2,
-      "oe_c": 6.1,
-      "gc": "C",
-      "oe_m": 5.43,
-      "gm": "A"
+      "pop": 2
      },
      {
       "w": 6,
@@ -36250,11 +34958,7 @@
       "course": 6,
       "exst": 0.18,
       "ai": 1,
-      "pop": 2,
-      "oe_c": 6.07,
-      "gc": "B",
-      "oe_m": 5.53,
-      "gm": "B"
+      "pop": 2
      }
     ],
     "wind": 2.0,
@@ -36488,11 +35192,7 @@
       "course": 1,
       "exst": 0.03,
       "ai": 76,
-      "pop": 66,
-      "oe_c": 6.9,
-      "gc": "A",
-      "oe_m": 5.7,
-      "gm": "C"
+      "pop": 66
      },
      {
       "w": 2,
@@ -36533,11 +35233,7 @@
       "course": 2,
       "exst": 0.12,
       "ai": 2,
-      "pop": 7,
-      "oe_c": 7.13,
-      "gc": "C",
-      "oe_m": 5.87,
-      "gm": "C"
+      "pop": 7
      },
      {
       "w": 3,
@@ -36578,11 +35274,7 @@
       "course": 3,
       "exst": 0.03,
       "ai": 12,
-      "pop": 8,
-      "oe_c": 7.07,
-      "gc": "B",
-      "oe_m": 5.4,
-      "gm": "B"
+      "pop": 8
      },
      {
       "w": 4,
@@ -36623,11 +35315,7 @@
       "course": 4,
       "exst": -0.01,
       "ai": 4,
-      "pop": 8,
-      "oe_c": 7.1,
-      "gc": "C",
-      "oe_m": 5.33,
-      "gm": "A"
+      "pop": 8
      },
      {
       "w": 5,
@@ -36668,11 +35356,7 @@
       "course": 5,
       "exst": -0.01,
       "ai": 5,
-      "pop": 7,
-      "oe_c": 7.0,
-      "gc": "A",
-      "oe_m": 5.43,
-      "gm": "B"
+      "pop": 7
      },
      {
       "w": 6,
@@ -36713,11 +35397,7 @@
       "course": 6,
       "exst": 0.09,
       "ai": 1,
-      "pop": 4,
-      "oe_c": 7.03,
-      "gc": "B",
-      "oe_m": 5.37,
-      "gm": "A"
+      "pop": 4
      }
     ],
     "wind": 7.0,
@@ -36912,11 +35592,7 @@
       "course": 1,
       "exst": -0.1,
       "ai": 74,
-      "pop": 57,
-      "oe_c": 7.23,
-      "gc": "C",
-      "oe_m": 5.3,
-      "gm": "B"
+      "pop": 57
      },
      {
       "w": 2,
@@ -36957,11 +35633,7 @@
       "course": 2,
       "exst": 0.14,
       "ai": 4,
-      "pop": 13,
-      "oe_c": 7.1,
-      "gc": "B",
-      "oe_m": 5.5,
-      "gm": "C"
+      "pop": 13
      },
      {
       "w": 3,
@@ -37002,11 +35674,7 @@
       "course": 3,
       "exst": -0.05,
       "ai": 7,
-      "pop": 10,
-      "oe_c": 7.07,
-      "gc": "A",
-      "oe_m": 5.37,
-      "gm": "B"
+      "pop": 10
      },
      {
       "w": 4,
@@ -37047,11 +35715,7 @@
       "course": 4,
       "exst": 0.1,
       "ai": 12,
-      "pop": 10,
-      "oe_c": 7.03,
-      "gc": "A",
-      "oe_m": 5.23,
-      "gm": "A"
+      "pop": 10
      },
      {
       "w": 5,
@@ -37092,11 +35756,7 @@
       "course": 5,
       "exst": 0.09,
       "ai": 3,
-      "pop": 7,
-      "oe_c": 7.1,
-      "gc": "B",
-      "oe_m": 5.2,
-      "gm": "A"
+      "pop": 7
      },
      {
       "w": 6,
@@ -37137,11 +35797,7 @@
       "course": 6,
       "exst": 0.12,
       "ai": 1,
-      "pop": 2,
-      "oe_c": 7.07,
-      "gc": "A",
-      "oe_m": 5.43,
-      "gm": "C"
+      "pop": 2
      }
     ],
     "wind": 7.0,
@@ -37334,10 +35990,6 @@
       "exst": 0.01,
       "ai": 75,
       "pop": 69,
-      "oe_c": 6.17,
-      "gc": "B",
-      "oe_m": 4.81,
-      "gm": "A",
       "mrank": 10,
       "mcount": 47
      },
@@ -37381,10 +36033,6 @@
       "exst": -0.07,
       "ai": 10,
       "pop": 9,
-      "oe_c": 6.03,
-      "gc": "A",
-      "oe_m": 4.95,
-      "gm": "A",
       "mrank": 20,
       "mcount": 47
      },
@@ -37428,10 +36076,6 @@
       "exst": 0.16,
       "ai": 6,
       "pop": 4,
-      "oe_c": 6.07,
-      "gc": "A",
-      "oe_m": 4.99,
-      "gm": "B",
       "mrank": 2,
       "mcount": 47
      },
@@ -37475,10 +36119,6 @@
       "exst": 0.08,
       "ai": 6,
       "pop": 11,
-      "oe_c": 6.07,
-      "gc": "A",
-      "oe_m": 5.13,
-      "gm": "C",
       "mrank": 1,
       "mcount": 47
      },
@@ -37522,10 +36162,6 @@
       "exst": 0.07,
       "ai": 1,
       "pop": 2,
-      "oe_c": 6.2,
-      "gc": "C",
-      "oe_m": 5.08,
-      "gm": "B",
       "mrank": 35,
       "mcount": 47
      },
@@ -37569,10 +36205,6 @@
       "exst": -0.05,
       "ai": 1,
       "pop": 5,
-      "oe_c": 6.25,
-      "gc": "C",
-      "oe_m": 5.25,
-      "gm": "C",
       "mrank": 33,
       "mcount": 47
      }
@@ -37831,10 +36463,6 @@
       "exst": -0.03,
       "ai": 81,
       "pop": 69,
-      "oe_c": 6.12,
-      "gc": "A",
-      "oe_m": 4.7,
-      "gm": "A",
       "mrank": 4,
       "mcount": 47
      },
@@ -37878,10 +36506,6 @@
       "exst": -0.02,
       "ai": 9,
       "pop": 12,
-      "oe_c": 6.2,
-      "gc": "B",
-      "oe_m": 4.87,
-      "gm": "B",
       "mrank": 31,
       "mcount": 47
      },
@@ -37925,10 +36549,6 @@
       "exst": 0.08,
       "ai": 4,
       "pop": 5,
-      "oe_c": 6.37,
-      "gc": "C",
-      "oe_m": 4.77,
-      "gm": "A",
       "mrank": 12,
       "mcount": 47
      },
@@ -37972,10 +36592,6 @@
       "exst": 0.15,
       "ai": 3,
       "pop": 6,
-      "oe_c": 6.25,
-      "gc": "C",
-      "oe_m": 5.12,
-      "gm": "B",
       "mrank": 18,
       "mcount": 47
      },
@@ -38019,10 +36635,6 @@
       "exst": 0.18,
       "ai": 1,
       "pop": 2,
-      "oe_c": 6.17,
-      "gc": "A",
-      "oe_m": 5.16,
-      "gm": "C",
       "mrank": 16,
       "mcount": 47
      },
@@ -38066,10 +36678,6 @@
       "exst": 0.15,
       "ai": 2,
       "pop": 6,
-      "oe_c": 6.2,
-      "gc": "B",
-      "oe_m": 5.17,
-      "gm": "C",
       "mrank": 15,
       "mcount": 47
      }
@@ -38246,10 +36854,6 @@
       "exst": 0.12,
       "ai": 62,
       "pop": 47,
-      "oe_c": 6.28,
-      "gc": "C",
-      "oe_m": 4.77,
-      "gm": "A",
       "mrank": 12,
       "mcount": 47
      },
@@ -38293,10 +36897,6 @@
       "exst": -0.04,
       "ai": 4,
       "pop": 6,
-      "oe_c": 6.2,
-      "gc": "B",
-      "oe_m": 5.04,
-      "gm": "B",
       "mrank": 47,
       "mcount": 47
      },
@@ -38340,10 +36940,6 @@
       "exst": -0.03,
       "ai": 23,
       "pop": 22,
-      "oe_c": 6.1,
-      "gc": "A",
-      "oe_m": 4.93,
-      "gm": "A",
       "mrank": 21,
       "mcount": 47
      },
@@ -38387,10 +36983,6 @@
       "exst": 0.08,
       "ai": 9,
       "pop": 12,
-      "oe_c": 6.2,
-      "gc": "B",
-      "oe_m": 5.09,
-      "gm": "B",
       "mrank": 42,
       "mcount": 47
      },
@@ -38434,10 +37026,6 @@
       "exst": 0.07,
       "ai": 2,
       "pop": 7,
-      "oe_c": 6.13,
-      "gc": "A",
-      "oe_m": 5.28,
-      "gm": "C",
       "mrank": 7,
       "mcount": 47
      },
@@ -38481,10 +37069,6 @@
       "exst": 0.18,
       "ai": 0,
       "pop": 5,
-      "oe_c": 6.15,
-      "gc": "B",
-      "oe_m": 5.18,
-      "gm": "C",
       "mrank": 17,
       "mcount": 47
      }
@@ -38739,10 +37323,6 @@
       "exst": -0.14,
       "ai": 82,
       "pop": 62,
-      "oe_c": 6.7,
-      "gc": "A",
-      "oe_m": 6.08,
-      "gm": "C",
       "mrank": 7,
       "mcount": 43
      },
@@ -38785,11 +37365,7 @@
       "course": 2,
       "exst": -0.08,
       "ai": 2,
-      "pop": 8,
-      "oe_c": 7.03,
-      "gc": "C",
-      "oe_m": 5.93,
-      "gm": "A"
+      "pop": 8
      },
      {
       "w": 3,
@@ -38831,10 +37407,6 @@
       "exst": -0.02,
       "ai": 3,
       "pop": 9,
-      "oe_c": 6.87,
-      "gc": "B",
-      "oe_m": 5.94,
-      "gm": "A",
       "mrank": 34,
       "mcount": 43
      },
@@ -38878,10 +37450,6 @@
       "exst": 0.04,
       "ai": 3,
       "pop": 9,
-      "oe_c": 6.9,
-      "gc": "C",
-      "oe_m": 5.96,
-      "gm": "B",
       "mrank": 2,
       "mcount": 43
      },
@@ -38925,10 +37493,6 @@
       "exst": 0.02,
       "ai": 5,
       "pop": 6,
-      "oe_c": 6.5,
-      "gc": "A",
-      "oe_m": 7.1,
-      "gm": "C",
       "mrank": 12,
       "mcount": 43
      },
@@ -38972,10 +37536,6 @@
       "exst": -0.01,
       "ai": 5,
       "pop": 7,
-      "oe_c": 6.83,
-      "gc": "B",
-      "oe_m": 5.96,
-      "gm": "B",
       "mrank": 20,
       "mcount": 43
      }
@@ -39149,10 +37709,6 @@
       "exst": 0.12,
       "ai": 74,
       "pop": 56,
-      "oe_c": 6.93,
-      "gc": "B",
-      "oe_m": 5.86,
-      "gm": "B",
       "mrank": 40,
       "mcount": 43
      },
@@ -39196,10 +37752,6 @@
       "exst": 0.02,
       "ai": 6,
       "pop": 11,
-      "oe_c": 6.87,
-      "gc": "A",
-      "oe_m": 5.7,
-      "gm": "A",
       "mrank": 26,
       "mcount": 43
      },
@@ -39243,10 +37795,6 @@
       "exst": 0.05,
       "ai": 11,
       "pop": 15,
-      "oe_c": 7.05,
-      "gc": "C",
-      "oe_m": 5.47,
-      "gm": "A",
       "mrank": 9,
       "mcount": 43
      },
@@ -39290,10 +37838,6 @@
       "exst": 0.19,
       "ai": 5,
       "pop": 7,
-      "oe_c": 6.83,
-      "gc": "A",
-      "oe_m": 5.97,
-      "gm": "C",
       "mrank": 1,
       "mcount": 43
      },
@@ -39337,10 +37881,6 @@
       "exst": 0.03,
       "ai": 3,
       "pop": 5,
-      "oe_c": 6.93,
-      "gc": "B",
-      "oe_m": 5.93,
-      "gm": "C",
       "mrank": 18,
       "mcount": 43
      },
@@ -39384,10 +37924,6 @@
       "exst": 0.14,
       "ai": 1,
       "pop": 6,
-      "oe_c": 6.87,
-      "gc": "A",
-      "oe_m": 5.84,
-      "gm": "B",
       "mrank": 6,
       "mcount": 43
      }
@@ -39586,10 +38122,6 @@
       "exst": 0.09,
       "ai": 71,
       "pop": 50,
-      "oe_c": 7.63,
-      "gc": "B",
-      "oe_m": 4.68,
-      "gm": "A",
       "mrank": 37,
       "mcount": 43
      },
@@ -39633,10 +38165,6 @@
       "exst": 0.16,
       "ai": 2,
       "pop": 8,
-      "oe_c": 7.66,
-      "gc": "B",
-      "oe_m": 5.18,
-      "gm": "C",
       "mrank": 40,
       "mcount": 43
      },
@@ -39680,10 +38208,6 @@
       "exst": 0.03,
       "ai": 3,
       "pop": 11,
-      "oe_c": 7.45,
-      "gc": "A",
-      "oe_m": 5.83,
-      "gm": "C",
       "mrank": 1,
       "mcount": 43
      },
@@ -39727,10 +38251,6 @@
       "exst": 0.03,
       "ai": 3,
       "pop": 6,
-      "oe_c": 7.91,
-      "gc": "C",
-      "oe_m": 4.99,
-      "gm": "B",
       "mrank": 42,
       "mcount": 43
      },
@@ -39774,10 +38294,6 @@
       "exst": -0.02,
       "ai": 20,
       "pop": 23,
-      "oe_c": 7.75,
-      "gc": "C",
-      "oe_m": 4.7,
-      "gm": "A",
       "mrank": 32,
       "mcount": 43
      },
@@ -39821,10 +38337,6 @@
       "exst": -0.02,
       "ai": 0,
       "pop": 2,
-      "oe_c": 7.58,
-      "gc": "A",
-      "oe_m": 4.88,
-      "gm": "B",
       "mrank": 35,
       "mcount": 43
      }
