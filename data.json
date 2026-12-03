@@ -1,5 +1,42 @@
 {
- "next_judge": [],
+ "next_judge": [
+  {
+   "code": "202612042101",
+   "race": "芦屋1R",
+   "deadline": "08:47",
+   "judge_at": "08:34"
+  },
+  {
+   "code": "202612042302",
+   "race": "唐津2R",
+   "deadline": "09:01",
+   "judge_at": "08:48"
+  },
+  {
+   "code": "202612042102",
+   "race": "芦屋2R",
+   "deadline": "09:13",
+   "judge_at": "09:00"
+  },
+  {
+   "code": "202612041101",
+   "race": "びわこ1R",
+   "deadline": "10:28",
+   "judge_at": "10:15"
+  },
+  {
+   "code": "202612042105",
+   "race": "芦屋5R",
+   "deadline": "10:33",
+   "judge_at": "10:20"
+  },
+  {
+   "code": "202612041801",
+   "race": "徳山1R",
+   "deadline": "10:37",
+   "judge_at": "10:24"
+  }
+ ],
  "pass_guar": null,
  "watch": [
   {
@@ -1205,7 +1242,7 @@
    "in1": 0.626
   }
  ],
- "updated": "2026-12-04 07:51",
+ "updated": "2026-12-04 08:09",
  "public_from": "20261021",
  "summary": {
   "本命": {
