@@ -34,15 +34,15 @@
     return '<nav class="tabs">' + T.map(function (t) { return '<a href="' + t[1] + '"' + (t[0] === act ? ' class="on"' : '') + '>' + t[0] + '</a>'; }).join('') + '</nav>';
   }
   function legend() {
-    return '<details class="lg"><summary>推奨の見方</summary><p>本命の4点が当たる確率で3段に分けています。過去3,092レース(10/19〜12/3)では、入る=的中47%・回収85% / 入ってもいい=32%・77% / 見送り寄り=18%・72%。どの段も回収100%は超えていません。当たりやすさの目安として使ってください。展示の後に変わることがあります</p></details>';
+    return '<details class="lg"><summary>推奨の見方</summary><p>本命の4点が当たる確率で3段に分けています。線を決めたあとの988レース(11/16〜12/3)で本命4点が当たった割合は、入る47% / 入ってもいい34% / 見送り寄り21%。当たりやすさの順で、儲かる順ではありません。展示の後に変わることがあります</p></details>';
   }
 
   // ---------- 今日 ----------
   function today(A) {
     var R = A.races, n = now(), vs = {};
     R.forEach(function (r) { (vs[r.venue] = vs[r.venue] || []).push(r); });
-    var cnt = {}; KS.forEach(function (k) { cnt[k] = 0; }); R.forEach(function (r) { if (r.osu) cnt[r.osu.t]++; });
     var up = R.filter(function (r) { return !r.result && (r.deadline || '') >= n; });
+    var cnt = {}; KS.forEach(function (k) { cnt[k] = 0; }); up.forEach(function (r) { if (r.osu) cnt[r.osu.t]++; });  // 見出しの数は「これから」の分だけ(12/4 終わったレース込みで数えて、絞ると0件になっていた)
     var h = head('今日のボートレース ' + R.length + 'レース', esc(A.date) + ' ・ ' + Object.keys(vs).length + '場');
     h += '<section><h2>今日の開催</h2><div class="venues">' + Object.keys(vs).map(function (v) {
       var a = vs[v], g = a[0], nx = a.filter(function (r) { return !r.result && (r.deadline || '') >= n; })[0];
@@ -52,19 +52,21 @@
     }).join('') + '</div></section>';
     h += '<section><h2>これからのレース <small>入る ' + cnt['入る'] + ' ・ 入ってもいい ' + cnt['入ってもいい'] + ' ・ 見送り寄り ' + cnt['見送り寄り'] + '</small></h2>' + legend() +
       '<div class="flt">' + ['全部'].concat(KS).map(function (k, i) { return '<button data-k="' + k + '"' + (i ? '' : ' class="on"') + '>' + k + '</button>'; }).join('') + '</div><div id="list">' +
-      (up.length ? up.map(row).join('') : '<p class="empty">今日のレースは終わりました</p>') + '</div></section>';
+      (up.length ? more(up, 20) : '<p class="empty">今日のレースは終わりました</p>') + '</div></section>';
     var done = R.filter(function (r) { return r.result; }).reverse();
-    if (done.length) h += '<section><h2>終わったレース</h2>' + done.slice(0, 40).map(row).join('') + '</section>';
+    if (done.length) h += '<section><h2>終わったレース <small>' + done.length + 'レース</small></h2>' + more(done, 10) + '</section>';
     app.innerHTML = h + tabs('今日');
     app.querySelectorAll('.flt button').forEach(function (b) {
       b.onclick = function () {
         app.querySelectorAll('.flt button').forEach(function (x) { x.classList.toggle('on', x === b); });
         var k = b.getAttribute('data-k');
-        document.getElementById('list').innerHTML = up.filter(function (r) { return k === '全部' || (r.osu && r.osu.t === k); }).map(row).join('') || '<p class="empty">ありません</p>';
+        var L = up.filter(function (r) { return k === '全部' || (r.osu && r.osu.t === k); }); document.getElementById('list').innerHTML = L.length ? more(L, 20) : '<p class="empty">ありません</p>';
       };
     });
   }
 
+  /* 2026-12-04 長い一覧は先に少しだけ、残りは「もっと見る」(Apple の一覧の作り方:いちばん関係のある物を先に・続きを見る手段を置く。156レースが1本の長い一覧だった) */
+  function more(L, n) { if (L.length <= n) return L.map(row).join(''); return L.slice(0, n).map(row).join('') + '<div class="mr" hidden>' + L.slice(n).map(row).join('') + '</div><button class="mrb" type="button" onclick="this.previousElementSibling.hidden=false;this.remove()">もっと見る(あと' + (L.length - n) + 'レース)</button>'; }
   // ---------- 場 ----------
   function venue(A, v) {
     var a = A.races.filter(function (r) { return r.venue === v; });
