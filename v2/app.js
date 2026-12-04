@@ -8,7 +8,11 @@
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
   var pct = function (x) { return x == null ? '−' : Math.round(x * 100) + '%'; };
   var KS = ['入る', '入ってもいい', '見送り寄り'];
-  var KC = { '入る': 'k1', '入ってもいい': 'k2', '見送り寄り': 'k3' };
+  var KC = { '入る': 'osu o1', '入ってもいい': 'osu o2', '見送り寄り': 'osu o3' };
+  /* 2026-12-04 22時 統括「v2は別ページで作らない。今のサイトに足す」:/v2/ のトップとレース画面は止めて、今のサイトへ送る。場ごとのページ(jo/)は検索の入口として残し、ボタンで今のサイトのその場へ */
+  var SITE = ROOT;
+  if (RC) { location.replace(SITE + '?r=' + encodeURIComponent(RC)); return; }
+  if (JO == null) { location.replace(SITE); return; }
   var JOC = { '桐生': '01', '戸田': '02', '江戸川': '03', '平和島': '04', '多摩川': '05', '浜名湖': '06', '蒲郡': '07', '常滑': '08', '津': '09', '三国': '10', 'びわこ': '11', '住之江': '12', '尼崎': '13', '鳴門': '14', '丸亀': '15', '児島': '16', '宮島': '17', '徳山': '18', '下関': '19', '若松': '20', '芦屋': '21', '福岡': '22', '唐津': '23', '大村': '24' };
   function link(q) { return HERE + 'index.html?' + q; }
   function jlink(v) { return HERE + 'jo/' + (JOC[v] || '') + '.html'; }
@@ -16,8 +20,8 @@
   function now() { var d = new Date(); return ('0' + d.getHours()).slice(-2) + ':' + ('0' + d.getMinutes()).slice(-2); }
   function night(r) { return r.nighter === 'N' ? 'ナイター' : r.nighter === 'M' ? 'モーニング' : r.nighter === 'MN' ? 'ミッドナイト' : ''; }
   function badge(r) {
-    if (!r.osu) return r.result ? '' : '<span class="k k0">判定前</span>';
-    return '<span class="k ' + KC[r.osu.t] + '">' + r.osu.t + '</span>';
+    if (!r.osu) return r.result ? '' : '<span class="osu o0">判定前</span>';
+    return '<span class="' + KC[r.osu.t] + '">' + r.osu.t + '</span>';
   }
   function state(r) {
     if (r.result) return '<span class="res">' + esc(r.result) + (r.pay ? ' ' + Number(r.pay).toLocaleString() + '円' : '') + '</span>';
@@ -25,12 +29,13 @@
   }
   function row(r) {
     var t = (r.ana && r.ana.tenkai && r.ana.tenkai[0]) || null;
-    return '<a class="row" href="' + link('r=' + r.code) + '"><span class="rn">' + esc(r.venue) + ' ' + r.rno + 'R</span>' + badge(r) +
+    return '<a class="row" href="' + SITE + '?r=' + r.code + '"><span class="rn">' + esc(r.venue) + ' ' + r.rno + 'R</span>' + badge(r) +
       '<span class="hd">' + (t ? t.w + '号艇の' + esc(t.k) + ' ' + t.ai + '%' : '') + '</span>' + state(r) + '</a>';
   }
-  function head(title, sub) { return '<header><a class="logo" href="' + link('') + '">予想くん</a><h1>' + esc(title) + '</h1>' + (sub ? '<p class="sub">' + sub + '</p>' : '') + '</header>'; }
+  function head(title, sub) { return '<header><a class="logo" href="' + SITE + '"><small>ボートレース予想くんの</small>的中ラボ</a><h1>' + esc(title) + '</h1>' + (sub ? '<p class="sub">' + sub + '</p>' : '') + '</header>'; }
+  function go(v) { return '<a class="go" href="' + SITE + '?jo=' + (JOC[v] || '') + '#races-sec"><b>予想くんのサイトで' + esc(v) + 'を見る</b><span>展示のあとの推奨・6艇分析・オッズ・LINEの予想 ›</span></a>'; }
   function tabs(act) {
-    var T = [['今日', link('')], ['場', link('jo=')], ['記録', ROOT + 'index.html#record'], ['会員', '#member']];
+    var T = [['今日の予想', SITE], ['全レース', SITE + (JOC[JO] ? '?jo=' + JOC[JO] : '') + '#races-sec'], ['的中・全記録', SITE + '#record'], ['24場データ', SITE + '#venues-sec']];
     return '<nav class="tabs">' + T.map(function (t) { return '<a href="' + t[1] + '"' + (t[0] === act ? ' class="on"' : '') + '>' + t[0] + '</a>'; }).join('') + '</nav>';
   }
   function legend() {
@@ -47,7 +52,7 @@
     h += '<section><h2>今日の開催</h2><div class="venues">' + Object.keys(vs).map(function (v) {
       var a = vs[v], g = a[0], nx = a.filter(function (r) { return !r.result && (r.deadline || '') >= n; })[0];
       var k1 = a.filter(function (r) { return r.osu && r.osu.t === '入る'; }).length;
-      return '<a class="vc" href="' + jlink(v) + '"><b>' + esc(v) + '</b><small>' + esc(g.grade || '') + ' ' + esc(night(g)) + ' ' + esc(g.day || '') + '</small><small>' +
+      return '<a class="vc" href="' + jlink(v) + '"><b>' + esc(v) + '</b><small>' + esc(/^IP/.test(g.grade || '') ? '一般' : (g.grade || '')) + ' ' + esc(night(g)) + ' ' + esc(g.day || '') + '</small><small>' +
         (nx ? '次 ' + nx.rno + 'R ' + esc(nx.deadline) : '終了') + '</small><small>入る ' + k1 + '</small></a>';
     }).join('') + '</div></section>';
     h += '<section><h2>これからのレース <small>入る ' + cnt['入る'] + ' ・ 入ってもいい ' + cnt['入ってもいい'] + ' ・ 見送り寄り ' + cnt['見送り寄り'] + '</small></h2>' + legend() +
@@ -72,7 +77,7 @@
     var a = A.races.filter(function (r) { return r.venue === v; });
     if (!a.length) {
       var vs = []; A.races.forEach(function (r) { if (vs.indexOf(r.venue) < 0) vs.push(r.venue); });
-      app.innerHTML = head(v ? '今日の' + v + 'は開催なし' : '場を選ぶ', '') + '<section><div class="venues">' + vs.map(function (x) { return '<a class="vc" href="' + jlink(x) + '"><b>' + esc(x) + '</b></a>'; }).join('') + '</div></section>' + tabs('場');
+      app.innerHTML = head(v ? '今日の' + v + 'は開催なし' : '場を選ぶ', '') + '<section><div class="venues">' + vs.map(function (x) { return '<a class="vc" href="' + jlink(x) + '"><b>' + esc(x) + '</b></a>'; }).join('') + '</div></section>' + tabs('全レース');
       return;
     }
     var g = a[0];
@@ -81,8 +86,8 @@
     a.forEach(function (r) {
       if (!r.result) return; nn++; var w = +r.result[0]; if (w) cw[w - 1]++;
     });
-    var h = head('今日の' + v + ' 競艇予想', esc(g.title || '') + ' ・ ' + esc(g.grade || '') + ' ' + esc(night(g)) + ' ' + esc(g.day || ''));
-    h += '<section><h2>12レースの推奨</h2>' + legend() + a.map(row).join('') + '</section>';
+    var h = head('今日の' + v + ' 競艇予想', esc(g.title || '') + ' ・ ' + esc(/^IP/.test(g.grade || '') ? '一般' : (g.grade || '')) + ' ' + esc(night(g)) + ' ' + esc(g.day || ''));
+    h += go(v) + '<section><h2>12レースの推奨</h2>' + legend() + a.map(row).join('') + '</section>';
     // 今日の1着の枠(終わった分)
     if (nn) h += '<section><h2>今日ここまでの1着の枠 <small>' + nn + 'レース</small></h2><div class="bars">' + cw.map(function (c, i) {
       return '<div><span>' + (i + 1) + '</span><i style="width:' + Math.round(c / nn * 100) + '%"></i><b>' + c + '</b></div>';
@@ -93,7 +98,7 @@
     if (M.length) h += '<section><h2>今日走るモーターの2連率 上位</h2><table class="t"><tr><th>順</th><th>モーター</th><th>2連率</th><th>選手</th></tr>' + M.map(function (b) {
       return '<tr><td>' + b.mrank + '</td><td>' + esc(b.mno) + '号機</td><td>' + b.motor + '%</td><td>' + esc(b.name) + '</td></tr>';
     }).join('') + '</table></section>';
-    app.innerHTML = h + tabs('場');
+    app.innerHTML = h + tabs('全レース');
   }
 
   function cno(b) { return b.course || b.w; }
