@@ -1,12 +1,6 @@
 {
  "next_judge": [
   {
-   "code": "202612121907",
-   "race": "下関7R",
-   "deadline": "18:04",
-   "judge_at": "17:51"
-  },
-  {
    "code": "202612121208",
    "race": "住之江8R",
    "deadline": "18:43",
@@ -35,6 +29,12 @@
    "race": "下関10R",
    "deadline": "19:36",
    "judge_at": "19:23"
+  },
+  {
+   "code": "202612122011",
+   "race": "若松11R",
+   "deadline": "19:58",
+   "judge_at": "19:45"
   }
  ],
  "pass_guar": null,
