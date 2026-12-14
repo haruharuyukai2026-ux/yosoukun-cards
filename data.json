@@ -1,18 +1,6 @@
 {
  "next_judge": [
   {
-   "code": "202612141105",
-   "race": "びわこ5R",
-   "deadline": "12:20",
-   "judge_at": "12:07"
-  },
-  {
-   "code": "202612140905",
-   "race": "津5R",
-   "deadline": "12:24",
-   "judge_at": "12:11"
-  },
-  {
    "code": "202612140605",
    "race": "浜名湖5R",
    "deadline": "12:29",
@@ -35,6 +23,18 @@
    "race": "福岡5R",
    "deadline": "12:49",
    "judge_at": "12:36"
+  },
+  {
+   "code": "202612140906",
+   "race": "津6R",
+   "deadline": "12:52",
+   "judge_at": "12:39"
+  },
+  {
+   "code": "202612141106",
+   "race": "びわこ6R",
+   "deadline": "12:55",
+   "judge_at": "12:42"
   }
  ],
  "pass_guar": null,
