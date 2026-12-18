@@ -162,8 +162,10 @@
     "4-6-5"
    ],
    "locked": false,
-   "result": null,
-   "pay": null
+   "result": "4-1-2",
+   "pay": 1550,
+   "hit": true,
+   "ret": 1550
   },
   {
    "code": "202612181301",
@@ -186,11 +188,11 @@
   }
  ],
  "alarm_sum": {
-  "n": 0,
-  "hit": 0,
-  "cost": 0,
-  "ret": 0,
-  "roi": null
+  "n": 1,
+  "hit": 1,
+  "cost": 2000,
+  "ret": 1550,
+  "roi": 77.5
  },
  "venues": [
   {
@@ -1322,7 +1324,7 @@
    "in1": 0.626
   }
  ],
- "updated": "2026-12-18 10:24",
+ "updated": "2026-12-18 10:29",
  "public_from": "20261021",
  "summary": {
   "本命": {
@@ -1383,11 +1385,11 @@
    "roi_old": null
   },
   "大穴警報": {
-   "n": 0,
-   "hit": 0,
-   "cost": 0,
-   "ret": 0,
-   "roi": null
+   "n": 1,
+   "hit": 1,
+   "cost": 2000,
+   "ret": 1550,
+   "roi": 77.5
   }
  },
  "judged": 4136,
