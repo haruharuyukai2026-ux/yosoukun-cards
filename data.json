@@ -2901,7 +2901,7 @@
    "in1": 0.626
   }
  ],
- "updated": "2026-12-20 18:35",
+ "updated": "2026-12-20 18:45",
  "public_from": "20261021",
  "summary": {
   "本命": {
@@ -22881,7 +22881,7 @@
      "hit": null,
      "star": null,
      "wide": [],
-     "f6": "1-??-??",
+     "f6": "1-???-?????・?-???-?????",
      "f12": null,
      "by_form": true,
      "form_ok": true,
@@ -22895,8 +22895,8 @@
      ],
      "old_top": "1-2-3",
      "form_by": "claude",
-     "style": "硬い",
-     "stake": 700,
+     "style": "中穴",
+     "stake": 300,
      "box": false,
      "o6": [],
      "o12": [],
