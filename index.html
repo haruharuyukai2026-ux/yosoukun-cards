@@ -1943,7 +1943,11 @@ window.zaiLoad=code=>(window.__zai=window.__zai||{})[code]||(window.__zai[code]=
 /* 12/22 材料表の「判断」に締切前の【買い目】と2着・3着が出ていた(運用が判断を展開の全文にしたため):展開タブと同じく締切まで伏せる。レースが見つからない時も伏せる */
 window.zaiLk=code=>{const L=[...(((window.__ARJ&&window.__ARJ.races)||[])),...((typeof DATA!=='undefined'&&DATA.records)||[])],r=L.find(x=>x&&x.code===code&&x.result)||L.find(x=>x&&x.code===code);if(!r)return true;if(r.result)return false;const td=new Date(Date.now()+9*36e5),day=td.toISOString().slice(0,10).replace(/-/g,''),hm=td.toISOString().slice(11,16),cd=String(code||'').slice(0,8);return cd>day||(cd===day&&(r.deadline||'99')>hm)};
 /* 12/22 タブの中の畳み(読みの中身・数字の表など)を開け閉めした時、外の枠(evmask)の高さが開く前のままで中身が切れていた:開け閉めのたびに今のタブの高さに合わせる */
-document.addEventListener('toggle',e=>{const d=e.target;if(!d||d.tagName!=='DETAILS')return;const pn=d.closest('.evp'),mk=pn&&pn.closest('.evmask');if(mk)requestAnimationFrame(()=>{mk.style.height=pn.offsetHeight+'px'})},true);
+window.evMkFix=pn=>{const mk=pn&&pn.closest('.evmask');if(!mk)return;const tr=mk.querySelector('.evtrack'),i=[...tr.children].indexOf(pn),cur=Math.round(-parseFloat(((tr.style.transform||'').match(/-?[\d.]+/)||[0])[0])/100);if(i===cur)mk.style.height=pn.offsetHeight+'px'};
+/* 12/22 iPhone で開閉の合図を取りこぼしても切れないように:押した時にも合わせ直し、中身の高さが変わったら自動で合わせる */
+window.__evRO=window.ResizeObserver?new ResizeObserver(es=>es.forEach(e=>window.evMkFix(e.target))):null;
+document.addEventListener('toggle',e=>{const d=e.target;if(!d||d.tagName!=='DETAILS')return;const pn=d.closest('.evp');if(pn){if(window.__evRO&&!pn.dataset.ro){pn.dataset.ro=1;window.__evRO.observe(pn)}requestAnimationFrame(()=>window.evMkFix(pn))}},true);
+document.addEventListener('click',e=>{const sm=e.target&&e.target.closest&&e.target.closest('summary');const pn=sm&&sm.closest('.evp');if(!pn)return;if(window.__evRO&&!pn.dataset.ro){pn.dataset.ro=1;window.__evRO.observe(pn)}[60,400].forEach(t=>setTimeout(()=>window.evMkFix(pn),t))},true);
 /* 12/22 材料表タブをやめて、表(成績・攻めと受け・直近と足)は展開タブの一番下に畳んで置く */
 window.zaiFold=r=>`<details class="zfold"><summary>読みの根拠(数字の表)<small>成績・攻めと受け・直近と足</small></summary><div class="zaix" data-code="${r.code}"><p class="wx">読み込み中…</p></div></details>`;
 window.zaiHTML=(z,code)=>{const Z=z&&z.zai;const LK=window.zaiLk(code);if(!Z||!Z.boats)return '<p class="wx">数字の表はまだだよ(準備ができたらここに並ぶよ)</p>';const B=Z.boats.slice().sort((a,b)=>(a.c||a.w)-(b.c||b.w)),pc=x=>x==null?'—':Math.round(x*100)+'%',st=x=>x==null?'—':(x<0?'F.':'.')+String(Math.round(Math.abs(x)*100)).padStart(2,'0'),K6=z.k6||{};
