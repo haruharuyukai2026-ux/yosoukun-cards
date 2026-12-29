@@ -1,5 +1,42 @@
 {
- "next_judge": [],
+ "next_judge": [
+  {
+   "code": "202612301401",
+   "race": "鳴門1R",
+   "deadline": "08:35",
+   "judge_at": "08:22"
+  },
+  {
+   "code": "202612302101",
+   "race": "芦屋1R",
+   "deadline": "08:51",
+   "judge_at": "08:38"
+  },
+  {
+   "code": "202612301402",
+   "race": "鳴門2R",
+   "deadline": "09:01",
+   "judge_at": "08:48"
+  },
+  {
+   "code": "202612302102",
+   "race": "芦屋2R",
+   "deadline": "09:17",
+   "judge_at": "09:04"
+  },
+  {
+   "code": "202612301403",
+   "race": "鳴門3R",
+   "deadline": "09:27",
+   "judge_at": "09:14"
+  },
+  {
+   "code": "202612302303",
+   "race": "唐津3R",
+   "deadline": "09:35",
+   "judge_at": "09:22"
+  }
+ ],
  "pass_guar": null,
  "free_today": [
   {
@@ -3461,7 +3498,7 @@
    "in1": 0.626
   }
  ],
- "updated": "2026-12-30 06:47",
+ "updated": "2026-12-30 07:02",
  "public_from": "20261021",
  "summary": {
   "本命": {
