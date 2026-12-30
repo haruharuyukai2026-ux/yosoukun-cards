@@ -3524,18 +3524,18 @@
    "h12": 396
   },
   "中穴": {
-   "n": 185,
+   "n": 186,
    "hit": 14,
-   "cost": 30700,
+   "cost": 30800,
    "ret": 45770,
-   "roi": 149.1
+   "roi": 148.6
   },
   "大穴": {
-   "n": 186,
+   "n": 188,
    "hit": 11,
-   "cost": 29800,
+   "cost": 30000,
    "ret": 25400,
-   "roi": 85.2
+   "roi": 84.7
   },
   "狙い目": {
    "n": 384,
@@ -29299,8 +29299,8 @@
    "race": "多摩川2R",
    "code": "202612300502",
    "public": true,
-   "result": null,
-   "pay": null,
+   "result": "3-1-4",
+   "pay": 5280,
    "groups": [
     {
      "kind": "中穴",
@@ -29311,7 +29311,7 @@
       34.3
      ],
      "ana": true,
-     "hit": null,
+     "hit": false,
      "yen": [
       1000
      ],
@@ -29327,7 +29327,7 @@
       59.7
      ],
      "ana": true,
-     "hit": null,
+     "hit": false,
      "yen": [
       null
      ],
@@ -29887,8 +29887,8 @@
    "race": "平和島1R",
    "code": "202612300401",
    "public": true,
-   "result": null,
-   "pay": null,
+   "result": "1-2-3",
+   "pay": 4580,
    "groups": [
     {
      "kind": "大穴",
@@ -29899,7 +29899,7 @@
       80.3
      ],
      "ana": true,
-     "hit": null,
+     "hit": false,
      "yen": [
       1000
      ],
