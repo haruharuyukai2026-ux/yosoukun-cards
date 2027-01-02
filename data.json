@@ -1,12 +1,5 @@
 {
- "next_judge": [
-  {
-   "code": "202701022411",
-   "race": "大村11R",
-   "deadline": "22:16",
-   "judge_at": "22:03"
-  }
- ],
+ "next_judge": [],
  "pass_guar": null,
  "free_today": [
   {
@@ -3140,7 +3133,7 @@
    "in1": 0.626
   }
  ],
- "updated": "2027-01-02 22:03",
+ "updated": "2027-01-02 22:05",
  "public_from": "20261021",
  "summary": {
   "本命": {
